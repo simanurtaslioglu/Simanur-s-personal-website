@@ -8,7 +8,7 @@ Bu proje, kendimi tanıtmak, geliştirdiğim uygulamaları sergilemek ve iletiş
 
 ## 🌐 Proje Önizlemesi
 
-![Personal Portfolio](assets/portfolio.png)
+![Personal Portfolio](portfolio.png)
 
 ## ✨ Özellikler
 
